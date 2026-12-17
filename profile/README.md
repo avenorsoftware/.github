@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/avenor-mark.svg" width="88" alt="Avenor Software logo" />
+  <img src="./assets/avenor-icon.png" width="112" alt="Avenor Software logo" />
 </p>
 
 <h1 align="center">Avenor Software</h1>
