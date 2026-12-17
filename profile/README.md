@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/avenor-software-wordmark.png" width="460" alt="Avenor Software" />
+  <img src="./assets/avenor-software-wordmark-v2.png" width="460" alt="avenor software" />
 </p>
 
 <p align="center">
