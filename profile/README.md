@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./assets/avenor-icon.png" width="112" alt="Avenor Software logo" />
+  <img src="./assets/avenor-software-wordmark.png" width="460" alt="Avenor Software" />
 </p>
-
-<h1 align="center">Avenor Software</h1>
 
 <p align="center">
   Practical, local-first developer tools that are easy to understand, run, and contribute to.
